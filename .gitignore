@@ -1,0 +1,18 @@
+data/
+data/*
+plots/
+plots/*
+backup data/
+backup data/*
+examples/
+examples/*
+docs/
+docs/*
+*.out
+wpsl2stat_interactive.ipynb
+wpsl2stat_playground.ipynb
+wpsl2statistics_interface.ipynb
+04_Parallel_Generation_Demo.ipynb
+.ipynb_checkpoints/
+.vscode/
+__pycache__/

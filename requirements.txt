@@ -1,0 +1,32 @@
+# WPSL2_Generate_Percolate Requirements
+
+# Core scientific computing
+numpy>=1.20.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+seaborn>=0.11.0
+
+# High-performance computing
+numba>=0.55.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+tqdm>=4.62.0
+
+# Configuration and utilities
+pyyaml>=5.4.0
+
+# Optional: Advanced statistical analysis
+scikit-learn>=1.0.0
+statsmodels>=0.13.0
+
+# Development and testing (optional)
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.9.0
+
+# Memory and performance monitoring (optional)
+psutil>=5.8.0
+memory-profiler>=0.60.0

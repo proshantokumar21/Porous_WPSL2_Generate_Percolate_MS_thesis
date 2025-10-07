@@ -1,0 +1,24 @@
+lattice_generation:
+  times: [5000, 10000, 15000, 20000]
+  discard_prob: 0.05
+  save_dir: "data/lattice_data"
+  max_time: 20000
+
+processing:
+  # Parallel processing settings for lattice generation
+  max_workers: 65  # Number of parallel workers
+
+percolation:
+  # Percolation analysis settings
+  times: [5000, 10000, 15000, 20000]
+  discard_prob: 0.05
+  source_dir: "data/lattice_data"
+  results_dir: "data/percolation_results"
+  max_workers: 65
+  first_span_iterations: 1000
+  thermodynamic_iterations: 1000
+
+statistics:
+  # Statistical analysis settings
+  results_dir: "data/percolation_results"
+  plots_dir: "plots"
